@@ -6,3 +6,6 @@
 同理可得，将2 × 2 2\times22×2的池化层等比例映射到特征图中,再取4格,最后将其拉伸为4 × 1 的vector
 1 × 1 的将其拉伸成1 × 1 的vector
 最后形成的是(16+4+1)*256(256是深度，fillters)的向量
+![](https://img-blog.csdnimg.cn/img_convert/d3e7fff535a58b0f77fc0bae1047900e.png)
+# Covn
+Covn输入输出的size大小相同，卷积核size 3*3 ，步长 1
